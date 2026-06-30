@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zona personal de Danka Valeria Pérez Rojas: música, fotografía, impresión 3D y diseño de uñas." />
+  <title>Danka Valeria | Zona personal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="logo" href="index.html">Danka<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="navLinks">
+      <a href="index.html">Inicio</a>
+      <a href="curriculum.html">Curriculum Vitae</a>
+      <a href="zona-personal.html" class="active">Zona personal</a>
+      <a href="mailto:dperezro@usal.es" class="pill-link">Contacto</a>
+    </nav>
+  </header>
+
+
+<section 
+  id="zona-hero" 
+  class="zona-personal-hero-down"
+  style="
+    width: 100% !important;
+    min-height: 100vh !important;
+    margin-top: 120px !important;
+    padding: 120px 0 130px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 90px !important;
+  "
+>
+  <div 
+    class="zona-hero-text"
+    style="
+      width: min(1050px, calc(100% - 36px)) !important;
+      margin: 0 auto !important;
+      text-align: center !important;
+    "
+  >
+    <h1>Este es un espacio para compartir mis gustos e ideas.</h1>
+
+    <p>
+      Esta sección funciona como una galería para mostrar lo que hago más allá de lo
+      académico y profesional. Aquí encontrarás música, fotografía, impresión 3D y otros intereses personales.
+    </p>
+  </div>
+
+  <figure 
+    class="zona-hero-image"
+    style="
+      width: min(1120px, calc(100% - 36px)) !important;
+      margin: 0 auto !important;
+      display: flex !important;
+      flex-direction: column !important;
+      gap: 18px !important;
+      border: none !important;
+      box-shadow: none !important;
+      overflow: visible !important;
+    "
+  >
+    <img src="assets/patos.jpeg" alt="Tienda de patos en Oporto, Portugal" />
+
+    <figcaption class="zona-image-note">
+      Tienda de patos, en Oporto, Portugal, 2025
+    </figcaption>
+  </figure>
+</section>
+
+
+
+    <section class="content-section" id="galeria">
+      <div class="section-heading">
+        
+        <h2>Mis gustos</h2>
+      </div>
+
+      <div class="hobby-grid">
+      
+<a class="hobby-card" href="musica.html">
+  <div class="hobby-visual">
+    <span>♪</span>
+  </div>
+
+  <div class="hobby-body">    
+    <h3>Música</h3>
+    <span>Mis canciones favoritas y artistas que me acompañan.</span>
+  </div>
+</a>
+
+
+<a class="hobby-card" href="fotografia.html">
+  <div class="hobby-visual alt-one">
+    <span>📷</span>
+  </div>
+
+  <div class="hobby-body">    
+    <h3>Fotografía</h3>
+    <span>Echa un vistazo a mis recuerdos.</span>
+  </div>
+</a>
+
+        <article class="hobby-card" data-category="impresion">
+          <div class="hobby-visual alt-two"><span>⬡</span></div>
+          <div class="hobby-body"><p>Impresión 3D</p><h3>Modelos e impresiones</h3><span>Zona donde podrás encontrar mis impresiones favoritas y modelos que he hecho.</span></div>
+        </article>
+        <article class="hobby-card" data-category="unas">
+          <div class="hobby-visual alt-three"><span>✧</span></div>
+          <div class="hobby-body"><p>Otros</p><h3>Color, detalle y estilo</h3><span>Inspiración y creatividad</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="quote-card">
+        <p>“Somos el medio para que el cosmos se conozca a sí mismo.”</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Danka Valeria Pérez Rojas</p>
+    <a href="curriculum.html">Ver Curriculum Vitae →</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

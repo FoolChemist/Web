@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Galería fotográfica de Danka Valeria Pérez Rojas." />
+  <title>Danka Valeria | Fotografía</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="logo" href="index.html"><span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="navLinks">
+      <a href="index.html">Inicio</a>
+      <a href="curriculum.html">Curriculum Vitae</a>
+      <a href="zona-personal.html">Zona personal</a>
+      <a href="musica.html">Música</a>
+      <a href="mailto:dperezro@usal.es" class="pill-link">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="photo-hero">
+      <div class="photo-hero-text">        
+        <h1>Fotografía</h1>
+        <p>
+          Aquí encontrarás una forma muy importante que forma parte de mi manera de mirar el mundo
+        </p>
+      </div>
+    </section>
+
+    <section class="photo-gallery-section">
+      <div class="photo-gallery" id="photoGallery"></div>
+
+      <div class="hero-buttons photo-back">
+        <a class="button secondary" href="zona-personal.html">Volver a zona personal</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Danka Valeria Pérez Rojas</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <script>
+const photos = [
+  {
+    src: "assets/fotografia/foto-01.jpeg",
+    title: "Canela",  
+    tag: "Mascotas",   
+    description: "Es una hermosa Beagle, hace parte de mi vida desde 2015"
+  },
+  {
+    src: "assets/fotografia/foto-02.jpeg",
+    title: "Osiris",
+    tag: "Mascotas",
+    description: "Un Pastor Belga de TEMU, de origen desconocido y encontrada en la calle, hace parte de mi vida desde 2020"
+  },
+  {
+    src: "assets/fotografia/foto-03.jpeg",
+    title: "La Maca",
+    tag: "Universidad",
+    description: "Una vista eespecial desde la sede \"La Macarena\", de la Universidad Distrital Francisco José de Caldas."
+  },
+  {
+    src: "assets/fotografia/foto-04.jpeg",
+    title: "Centro de Bogotá",
+    tag: "Bogotá",
+    description: "Esta foto la tomé justo al frente del planetario, en todo el centro de la ciudad, con vista a la torre Colpatria"
+  },
+  {
+    src: "assets/fotografia/foto-05.jpeg",
+    title: "Familia",
+    tag: "Familia",
+    description: "Este fue para un Cumpleaños de mi hermano, allá en 2023"
+  },
+  {
+    src: "assets/fotografia/foto-06.jpeg",
+    title: "Tibabita",
+    tag: "Bogotá",
+    description: "Increíble vista desde la ventana de mi habitación"
+  },
+  {
+    src: "assets/fotografia/foto-07.jpeg",
+    title: "Museos",
+    tag: "Bogotá",
+    description: "Parte de la exposición que se encontraba en el edificio Atrio, en el centro de la ciudad"
+  },
+  {
+    src: "assets/fotografia/foto-08.jpeg",
+    title: "Bogotá",
+    tag: "Bogotá",
+    description: "Buen trozo de mi amada Bogotá"
+  },
+  {
+    src: "assets/fotografia/foto-09.jpeg",
+    title: "Teatro",
+    tag: "Bogotá",
+    description: "Mi mamá y yo fuimos a esta obra de teatro por un trabajo de su universidad"
+  },
+  {
+    src: "assets/fotografia/foto-10.jpeg",
+    title: "Laboratorio",
+    tag: "Academia",
+    description: "Día de rotaevaporar muestras"
+  },
+  {
+    src: "assets/fotografia/foto-11.jpeg",
+    title: "Camilo",
+    tag: "Hermano",
+    description: "Su primer día de trabajo"
+  },
+  {
+    src: "assets/fotografia/foto-12.jpeg",
+    title: "Reunión",
+    tag: "Docente",
+    description: "Al terminar los cursos que dictábamos, usualmente se hacía una reunión con los estudiantes para que conocieran la universidad, aquí estábamos en la facultad de Ciencias Sociales, en la Universidad Nacional, jugando UNO"
+  },
+    {
+    src: "assets/fotografia/foto-13.jpeg",
+    title: "Laboratorio",  
+    tag: "Academia",   
+    description: "¿Qué puede malir sal?"
+  },
+  {
+    src: "assets/fotografia/foto-14.jpeg",
+    title: "NEA",
+    tag: "UNAL",
+    description: "Nuevo Edificio de Artes, de la Nacional"
+  },
+  {
+    src: "assets/fotografia/foto-15.jpeg",
+    title: "Muchos días de últimos días",
+    tag: "Yo",
+    description: "Mi último día con Ortodoncia, para quedar con los dientes perfectos"
+  },
+  {
+    src: "assets/fotografia/foto-16.jpeg",
+    title: "Grado",
+    tag: "Mamá",
+    description: "El día de su graduación"
+  },
+  {
+    src: "assets/fotografia/foto-17.jpeg",
+    title: "Grado",
+    tag: "Familia",
+    description: "Los creadores de mi creadora"
+  },
+  {
+    src: "assets/fotografia/foto-18.jpeg",
+    title: "Grado",
+    tag: "Familia",
+    description: "Cena después del grado"
+  },
+  {
+    src: "assets/fotografia/foto-19.jpeg",
+    title: "Cenas",
+    tag: "Familia",
+    description: "En el restaurante La Jugueteria"
+  },
+  {
+    src: "assets/fotografia/foto-20.jpeg",
+    title: "Vías",
+    tag: "Viajes",
+    description: "Carreteras de Colombia"
+  },
+  {
+    src: "assets/fotografia/foto-21.jpeg",
+    title: "Paralelismo cinematográfico",
+    tag: "?",
+    description: "Espera espera, yo te he visto en alguna parte..."
+  },
+  {
+    src: "assets/fotografia/foto-22.jpeg",
+    title: "Mmmm",
+    tag: "?",
+    description: "¡Bender el auto lobo!"
+  },
+  {
+    src: "assets/fotografia/foto-23.jpeg",
+    title: "León Larregui",
+    tag: "Conciertos",
+    description: "Recién sacaba su Álbum Prismarama"
+  },
+  {
+    src: "assets/fotografia/foto-24.jpeg",
+    title: "El guardián",
+    tag: "Sombra",
+    description: "Descansa en silencio, como quien conversa con la tarde. La luz entra suave y dibuja en la pared otro perro, hecho de sombra y memoria, como si el alma también quisiera acostarse a su lado."
+  },
+];
+
+    if (photoGallery) {
+      photos.forEach((photo, index) => {
+        const article = document.createElement("article");
+        article.className = `photo-story ${index % 2 === 0 ? "photo-left" : "photo-right"}`;
+
+        article.innerHTML = `
+          <figure class="photo-frame">
+            <img src="${photo.src}" alt="${photo.title}" loading="lazy" />
+          </figure>
+
+          <div class="photo-description">
+            <span>${photo.tag}</span>
+            <h2>${photo.title}</h2>
+            <p>${photo.description}</p>
+          </div>
+        `;
+
+        photoGallery.appendChild(article);
+      });
+    }
+
+    const photoObserver = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+          }
+        });
+      },
+      {
+        threshold: 0.18
+      }
+    );
+
+    document.querySelectorAll(".photo-story").forEach(card => {
+      photoObserver.observe(card);
+    });
+  </script>
+</body>
+</html>
